@@ -1,0 +1,13 @@
+pipeline,stream,resource,dicts_served,rows_raw,rows_clean
+Akbar,POS,BilLex,25,91635,90805
+Akbar,nonPOS,BilLex,7,588,468
+mine,POS,BilLex,51,250039,248880
+mine,nonPOS,BilLex,31,56775,55333
+Akbar,POS,Morph,25,36302,34713
+Akbar,nonPOS,Morph,6,147,110
+mine,POS,Morph,51,106102,101676
+mine,nonPOS,Morph,30,16240,15267
+Akbar,POS,Parcor,25,66980,64343
+Akbar,nonPOS,Parcor,7,7564,7371
+mine,POS,Parcor,51,180022,175828
+mine,nonPOS,Parcor,31,54498,52811

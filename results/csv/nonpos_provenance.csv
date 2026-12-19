@@ -1,0 +1,6 @@
+dict_id,n_gold,survive_0_KorpusEntri,survive_1_HeaderFooter,survive_2_Polisemi,survive_3_Singkatan,survive_4_nonPOSstream,survive_5_RemoveAnomali,survive_6_MainEntry,survive_7_SplitDef,survive_8_EkstraksiInfo,survive_9_Cleaning,missing_total,never_in_source,flagged_anomali,clean_drop,lost_at_stage8,lost_at_stage8_anomali
+1,100,42,42,42,42,42,42,42,42,27,28,72,57,13,2,15,13
+17,100,46,45,45,45,45,45,45,45,29,29,71,54,14,2,16,14
+47,100,45,45,45,45,45,45,45,45,30,30,70,55,13,2,15,13
+78,100,85,85,85,85,85,85,85,85,81,76,24,14,3,6,4,3
+85,100,69,70,70,70,70,70,70,70,65,47,53,31,4,19,5,4

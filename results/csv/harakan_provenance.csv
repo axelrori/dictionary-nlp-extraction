@@ -1,0 +1,6 @@
+dict,0_EntryCorpus,1_HeaderFooter,2_Polysemy,3_Abbreviations,4_RemoveAnomaly,5_MainEntry,6_SplitDef,7_ExtractionInfo,8_Cleaning,flagged_anomali_total
+4,93,94,94,94,94,94,94,55,55,34
+19,93,93,93,93,93,93,93,55,55,30
+24,67,67,67,67,67,67,67,44,45,26
+46,76,76,76,76,76,76,76,53,58,21
+91,95,95,95,95,95,95,95,85,89,6

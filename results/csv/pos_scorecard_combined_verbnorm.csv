@@ -1,0 +1,10 @@
+dict_id,method,covered,acc_covered (%),acc_overall (%),macro_F1 (covered)
+ALL,CD,343,85.7,59.9,54.7
+ALL,RB_asal,343,73.8,51.5,40.5
+ALL,RB_tujuan,343,63.3,44.2,29.4
+ALL,CRF_asal,343,45.8,32.0,24.0
+ALL,CRF_tujuan,343,44.0,30.8,16.0
+ALL,TB_tujuan,343,41.1,28.7,17.7
+ALL,BERT_asal,343,39.1,27.3,8.4
+ALL,BERT_tujuan,343,38.5,26.9,7.9
+ALL,TB_asal,343,37.9,26.5,15.1

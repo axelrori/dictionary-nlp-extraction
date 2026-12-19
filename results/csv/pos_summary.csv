@@ -1,0 +1,31 @@
+dict_id,stage,pipeline,recall_raw (%),recall_reachable (%),gold_total,gold_reachable,quality_metric,quality (%)
+4,BilLex,Harakan,55.0,59.1,100.0,93.0,has_translation,100.0
+4,BilLex,Axel (POS),83.0,89.2,100.0,93.0,has_translation,100.0
+4,Morphology,Harakan,10.0,10.8,100.0,93.0,tag_accuracy,90.0
+4,Morphology,Axel (POS),32.0,34.4,100.0,93.0,tag_accuracy,93.5
+4,Parcor,Harakan,2.0,2.2,100.0,93.0,pair_accuracy,100.0
+4,Parcor,Axel (POS),60.0,63.4,100.0,93.0,pair_accuracy,83.3
+19,BilLex,Harakan,55.0,58.7,100.0,92.0,has_translation,98.2
+19,BilLex,Axel (POS),74.0,80.4,100.0,92.0,has_translation,100.0
+19,Morphology,Harakan,9.0,9.8,100.0,92.0,tag_accuracy,100.0
+19,Morphology,Axel (POS),22.0,23.9,100.0,92.0,tag_accuracy,95.5
+19,Parcor,Harakan,26.0,27.2,100.0,92.0,pair_accuracy,11.5
+19,Parcor,Axel (POS),58.0,60.9,100.0,92.0,pair_accuracy,53.4
+24,BilLex,Harakan,44.0,63.8,100.0,69.0,has_translation,97.7
+24,BilLex,Axel (POS),59.0,84.1,100.0,69.0,has_translation,89.8
+24,Morphology,Harakan,22.0,31.9,100.0,69.0,tag_accuracy,95.5
+24,Morphology,Axel (POS),29.0,42.0,100.0,69.0,tag_accuracy,96.6
+24,Parcor,Harakan,18.0,17.4,100.0,69.0,pair_accuracy,16.7
+24,Parcor,Axel (POS),32.0,34.8,100.0,69.0,pair_accuracy,28.1
+46,BilLex,Harakan,57.0,65.8,100.0,79.0,has_translation,93.0
+46,BilLex,Axel (POS),75.0,89.9,100.0,79.0,has_translation,93.3
+46,Morphology,Harakan,34.0,38.0,100.0,79.0,tag_accuracy,93.9
+46,Morphology,Axel (POS),41.0,51.9,100.0,79.0,tag_accuracy,97.4
+46,Parcor,Harakan,36.0,35.4,100.0,79.0,pair_accuracy,38.9
+46,Parcor,Axel (POS),59.0,63.3,100.0,79.0,pair_accuracy,30.5
+91,BilLex,Harakan,89.0,89.5,100.0,95.0,has_translation,95.5
+91,BilLex,Axel (POS),94.0,94.7,100.0,95.0,has_translation,95.7
+91,Morphology,Harakan,14.0,14.7,100.0,95.0,tag_accuracy,100.0
+91,Morphology,Axel (POS),15.0,15.8,100.0,95.0,tag_accuracy,100.0
+91,Parcor,Harakan,95.0,94.7,100.0,95.0,pair_accuracy,88.4
+91,Parcor,Axel (POS),96.0,95.8,100.0,95.0,pair_accuracy,85.4

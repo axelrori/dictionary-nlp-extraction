@@ -1,0 +1,4 @@
+resource,dicts_served_akbar,dicts_served_mine,dicts_served_akbar_POS,dicts_served_mine_POS,dicts_served_akbar_nonPOS,dicts_served_mine_nonPOS,clean_rows_akbar,clean_rows_mine,clean_rows_mine_nonPOS_netnew,clean_rows_akbar_nonPOS_misclassified
+BilLex,32,82,25,51,7,31,91273,304213,55333,468
+Morph,31,81,25,51,6,30,34823,116943,15267,110
+Parcor,32,82,25,51,7,31,71714,228639,52811,7371

@@ -1,0 +1,494 @@
+dict_id,source_lemma,main_lemma,kalimat_asal,gold_pos,RB_asal,RB_asal_n_occ,RB_asal_all_tags,RB_tujuan,RB_tujuan_n_occ,RB_tujuan_all_tags,TB_asal,TB_asal_n_occ,TB_asal_all_tags,TB_tujuan,TB_tujuan_n_occ,TB_tujuan_all_tags,CD,CD_n_occ,CD_all_tags,CRF_asal,CRF_asal_n_occ,CRF_asal_all_tags,CRF_tujuan,CRF_tujuan_n_occ,CRF_tujuan_all_tags,BERT_asal,BERT_asal_n_occ,BERT_asal_all_tags,BERT_tujuan,BERT_tujuan_n_occ,BERT_tujuan_all_tags
+4,pengacara,acara,sebelum sidang tersangka boleh mencari pengacara,n,n,4,n,n,4,n,n,4,"n,v",n,4,"n,v",n,4,n,v,4,v,v,4,"n,v",n,4,n,n,4,n
+4,agak,agak,kelihatannya ia agak pintar,n,n,8,n,n,8,n,n,8,"n,v",n,8,n,n,8,n,n,8,"a,n,v",n,8,"adv,n",n,8,n,n,8,n
+4,ahli,ahli,dia seorang yg ahli menjalankan mesin itu,n,n,11,n,n,11,n,n,11,"a,n,v",n,11,"n,p,v",n,11,n,n,11,"n,num,v",n,11,n,n,11,n,n,11,n
+4,ampun,ampun,setelah ia menyadari akan kesalahannya ia mina ampun,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+4,kearsipan,arsip,dokumentasi yg lengkap tergantung pd kearsipan yg baik,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+4,atau,atau,"Anda boleh memilih yg mana saja majalah, buletin atau surat kabar",p,n,11,n,n,11,n,n,11,"a,adv,n",n,11,"n,p,v",n,11,n,v,11,"a,n,v",n,11,n,n,11,n,n,11,n
+4,badan,badan,pulang main badan anak itu selalu kotor,n,n,25,n,n,25,n,n,29,"a,n,num,v",n,29,"a,n,p,v",n,29,n,v,29,"a,n,v",n,29,"n,v",n,29,n,n,29,n
+4,membadik,badik,krn sakit hati dia membadik kawannya,vt,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+4,bahwa,bahwa,ia mengira bahwa hari ini libur,p,n,13,n,a,13,a,n,13,"a,n,v",v,13,"a,n,v",p,13,p,n,13,"n,v",n,13,"n,v",n,13,n,n,13,n
+4,baik,baik,karangan bunga itu baik sekali,a,n,61,n,n,61,n,n,61,"a,n,v",n,61,"a,adv,n,p,v",a,61,a,v,61,"a,n,p,v",n,61,"n,v",n,61,n,n,61,n
+4,banditisme,bandit,operasi thd banditisme di ibu kota ditingkatkan,n,n,4,n,n,4,n,v,4,"a,v",n,4,"a,n",n,4,n,v,4,v,v,4,v,n,4,n,n,4,n
+4,bangau,bangau,"setingi-tingi bangau terbang, surutnya ke kubangan",n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,bapak,bapak,ia baru saja datang habis mengunjungi bapaknya di kampung,n,n,8,n,n,8,n,n,8,"n,v",n,8,"n,v",n,8,n,v,8,"n,v",n,8,"n,v",n,8,n,n,8,n
+4,benang,benang,menegakkan benang basah,n,n,10,n,n,10,n,n,10,n,n,10,"n,p,v",n,10,n,n,10,"a,n",n,10,"a,n",n,10,n,n,10,n
+4,membenci,benci,km sifatnya yg buruk itu banyak orang yg membencinya,vt,v,1,v,v,1,v,n,1,n,adv,1,adv,v,1,v,a,1,a,n,1,n,n,1,n,n,1,n
+4,bibit,bibit,jagung yg tua itu bagus untuk bibit,n,n,2,n,n,2,n,a,2,"a,n",n,2,"n,v",n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+4,bilas,bilas,bilaslah pakaian yg sudah disabun,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+4,bimbang,bimbang,ia masih bimbang menerima usul itu,a,n,2,n,v,2,v,n,2,n,v,2,v,a,2,a,n,2,n,n,2,n,n,2,n,n,2,n
+4,bingkai,bingkai,bingkai papan tulis itu sudah rusak,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n
+4,berbintik-bintik,bintik,kulitnya berbintik-bintik,a,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+4,bros,bros,bros yg dipakainya bagus sekali,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n
+4,membubarkan,bubar,komandan upacara membubarkan barisan,vt,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+4,bungalo,bungalo,waktu libur semester kami menginap di bungalo,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+4,pembunuhan,bunuh,"rekonstruksi pembunuhan itu dilaksanakan bulan 
+lalu",a,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,v,3,v,n,3,"n,v",n,3,n,n,3,n
+4,mencemarkan,cemar,asap itu mencemarkan lingkungan,vt,num,2,num,n,2,n,n,2,"n,num",n,2,n,v,2,v,v,2,v,v,2,v,n,2,n,n,2,n
+4,kecerdasan,ceramah,perpustakaan didirikan untuk meningkatkan kecerdasan masyarakat,n,n,2,n,n,2,n,n,2,"n,v",n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+4,mencetak,cetak,mencetak kamus,vt,v,2,v,v,2,v,v,2,v,v,2,v,v,2,v,n,2,n,n,2,n,n,2,n,n,2,n
+4,memperdagangkan,dagang, orang itu memperdagangkan barang-barang antik,vt,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+4,pendapatan,dapat,adikku sudah dapat berjalan,v,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n
+4,dekadensi,dekadensi,seni sastra Indonesia mengalami dekadensi,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,a,2,a,n,2,n,n,2,n,n,2,n
+4,demam,demam,semalam saya demam,a,n,3,n,n,3,n,n,3,"a,n",n,3,n,a,3,a,n,3,"n,v",n,3,n,n,3,n,n,3,n
+4,demonstrasi,demonstrasi,demonstrasi di pinggir jalan,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n
+4,desak,desak,,v,p,2,p,n,2,n,p,2,p,n,2,n,v,2,v,n,2,n,v,2,v,n,2,n,n,2,n
+4,deskripsi,deskripsi,kamus yg baik membuat deskripsi tt aspek leksikon secara tuntas,n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+4,dilema,dilema,dia menghadapi dilema  yg sangat sulit,n,v,3,v,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n
+4,dominan,dominan,x lebih dominan dr pd y ,a,n,3,n,a,3,a,n,3,n,a,3,"a,adv",a,3,a,n,3,n,n,3,n,n,3,n,n,3,n
+4,kedudukan,duduk,gerhana matahari terjadi pd waktu kedudukan bulan tepat di antara bumi dan matahari,n,v,4,v,n,4,n,n,4,"n,v",n,4,"n,p",n,4,n,n,4,"a,n",n,4,"n,v",n,4,n,n,4,n
+4,duka,duka,kawan dl suka dan duka,a,a,1,a,v,1,v,n,1,n,n,1,n,a,1,a,a,1,a,n,1,n,n,1,n,n,1,n
+4,mendustai,dusta,ia mendustai kakaknya,vt,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+4,dwitunggal,dwitunggal,dwitunggal Sukarno-Hatta,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,eja,eja,"sebelum membacanya, huruf-huruf itu kau eja dulu",v,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+4,keemasan,emas,"tangkai bunga itu hijau, sedangkan bunganya kuning keemasan",n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,entah,entah,"entah apa yg dibawanya tadi, saya tidak melihatnya",adv,n,1,n,p,1,p,n,1,n,n,1,n,adv,1,adv,a,1,a,v,1,v,n,1,n,n,1,n
+4,eram,eram,eram kan saja telur bebek ini dgn listrik,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+4,fenomena,fenomena,gerhana adalah salah satu fenomena ilmu pengetahuan,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,fundamental,fundamental,iman merupakan suatu hal yg sangat fundamental di dl kehidupan manusia,a,n,2,n,a,2,a,n,2,n,a,2,a,a,2,a,n,2,n,n,2,n,n,2,n,n,2,n
+4,menggadaikan,gadai,ia menggadaikan gelang dan kalung istrinya untuk berjudi,vt,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+4,bergaung,gaung,dl gedung yg besar itu bunyi akan bergaung juga,vi,v,1,v,v,1,v,v,1,v,a,1,a,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+4,gergaji,gergaji,spt gergaji dua mata,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,gigil,gigil,,v,a,1,a,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+4,menggiling,giling,setiap hari ibu menggiling cabe untuk masak,vt,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+4,penggodokan,godok,setelah penggodokan dl penataran itu selesal diharapkan akan lahir wartawan-wartawan yg bermutu,n,n,5,n,n,5,n,v,5,"a,n,v",n,5,n,n,5,n,v,5,v,v,5,"n,v",n,5,n,n,5,n
+4,goresan,gores,hasil goresannya cukup bagus,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+4,guna,guna,guna kepentingan umum,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+4,gunjing,gunjing,jangan suka gunjing orang,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n
+4,perguruan,guru,perguruan tinggi negeri,n,n,2,n,n,2,n,a,2,a,n,2,n,n,2,n,v,2,"n,v",n,2,n,n,2,n,n,2,n
+4,penggusuran,gusur,penggusuran penduduk telah dimulai,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,hafal,hafal,anak berumur tiga tahun itu hafal nama-nama kepala negara,v,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+4,halal,halal,perbuatan halal akan direstui Tuhan,n,a,2,a,a,2,a,a,2,a,a,2,a,a,2,a,n,2,n,n,2,n,n,2,n,n,2,n
+4,halusinasi,halusinasi,setalah sakit berat itu ia sering berhalusinasi,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+4,hari,hari,kita selalu bekerja setiap hari,n,n,24,n,n,24,n,n,24,"a,n",n,24,"a,n,v",n,24,n,n,24,"a,n,num,v",n,24,"a,n",n,24,n,n,24,n
+4,hinggap,hinggap,kumbang hinggap di bunga,v,n,1,n,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,p,1,p,n,1,n,n,1,n
+4,ijuk,ijuk,ijuk sapu itu lembut,n,n,9,n,n,9,n,a,9,"a,v",n,9,"n,v",n,9,n,v,9,"a,v",n,9,n,n,9,n,n,9,n
+4,ilegal,ilegal,orang asing itu masuk ke Indonesia secara ilegal,a,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,a,1,a,n,1,n,n,1,n,n,1,n
+4,ilustrator,ilustrator,dia pernah menjadi ilustrator buku-buku terbitan Balai Pustaka,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n
+4,incaran,incar,harimau itu sedang mencari incarannya,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,indikasi,indikasi,dgn siap siaganya pasukan ABRI di perempatan jalan merupakan indikasi adanya kerawanan,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+4,infeksi,infeksi,luka yg tidak dibersihkan dapat menyebabkan infeksi,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+4,mengizinkan,izin,orang yuanya telah mengizinkannya untuk segera menikah,vt,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,adv,1,adv,n,1,n,n,1,n,n,1,n
+4,jalur,jalur,pohon pisang itu ditanam berjalur,n,a,1,a,n,1,n,a,1,a,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+4,jatuh,jatuh,adik jatuh dr pohon,v,a,17,a,a,17,a,a,17,"a,n",n,17,"a,n,v",v,17,v,v,17,"a,adv,n,v",n,17,"n,v",n,17,n,n,17,n
+4,jenis,jenis,lembu dan kerbau jenis binatang menyusui,n,n,6,n,n,6,n,n,6,"n,v",n,6,"n,p,v",n,6,n,v,6,"n,v",n,6,n,n,6,n,n,6,n
+4,jodoh,jodoh,ia telah bertemu dgn jodohnya,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+4,pengaderan,kader,kader penerus,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,kalengan,kaleng,makanan kalengan sudah disiapkan km kapal akan berlayar,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+4,kanker,kanker,penyakit kanker otak,n,n,2,n,n,2,n,n,2,n,v,2,"n,v",n,2,n,a,2,"a,n",n,2,n,n,2,n,n,2,n
+4,kapak,kapak,ayah membelah kayu dgn kapak,n,v,2,v,n,2,n,num,2,"n,num",v,2,v,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+4,kapten,kapten,kapten kesebelasan Indonesia mengajukan protes kpd wasit,n,n,8,n,n,8,n,n,8,"a,n,v",n,8,"n,v",n,8,n,v,8,"a,adv,v",n,8,n,n,8,n,n,8,n
+4,kaus,kaus,baju kaus buatan Singapura itu sangat bagus sekali,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,kemih,kemih,di saluran kemihnya terdapat batu ginjal,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,kenan,kenan,anak yg hilang itu mempunyai kenan di pelipis mata,n,v,1,v,v,1,v,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+4,ketat,ketat,pengawasan di waktu EBTA sangat ketat sekali,a,a,2,a,a,2,a,n,2,n,a,2,a,a,2,a,n,2,n,n,2,n,n,2,n,n,2,n
+4,ketumbar,ketumbar,untuk membuat dendeng diperlukan ketumbar,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,kicauan,kicau,kicau burung,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n
+4,sekilas,kilas,kilas balik,n,n,2,n,a,2,a,adv,2,"adv,v",a,2,a,adv,2,adv,a,2,a,n,2,n,n,2,n,n,2,n
+4,berkilat,kilat,lantai itu berkilat setelah dibersihkan,vi,n,2,n,n,2,n,n,2,"a,n",n,2,n,v,2,v,a,2,a,n,2,n,n,2,n,n,2,n
+4,mengklaim,klaim,ada negara lain yg mengklaim kepulauan kita,vt,v,2,v,v,2,v,v,2,v,n,2,n,v,2,v,v,2,v,n,2,n,n,2,n,n,2,n
+4,koalisi,koalisi,kabinet koalisi itu didukung partai yg besar,n,n,2,n,n,2,n,n,2,n,a,2,"a,n",n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+4,kekompakan,kompak,kekompakan anak itu patut dicontoh,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+4,kompak,kompak,kedua anak itu selalu kompak,a,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+4,kongres,kongres,"kongres negara-negara berkembang sudah 
+dimulai",n,n,4,n,n,4,n,n,4,n,n,4,"a,n",n,4,n,n,4,"a,n,v",n,4,"n,v",n,4,n,n,4,n
+4,konsisten,konsisten,perbuatan hendak konsisten dgn perkataan,n,n,2,n,a,2,a,n,2,n,a,2,a,a,2,a,n,2,n,n,2,n,n,2,n,n,2,n
+4,korps,korps,korps polisi militer,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+4,kumal,kumal,pakaian saya sudah kumal krn tidak digosok,a,v,1,v,a,1,a,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+4,kupasan,kupas,kupasannya sangat rapi,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+4,kurikuler,kurikuler,siswa disuruh membuat tugas kurikuler,a,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+4,kurva,kurva,sudut kurva itu membentuk parabola,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+19,mengajak,ajak,Amin mengajak temannya mengail,vt,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+19,memperanakkan,anak,ibu tua itu memperanakkan anak yg terlantar,vt,num,1,num,n,1,n,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+19,terapung-apung,apung,kapal yg rusak itu terapung-apung di lautan,vi,v,1,v,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+19,arisan,arisan,arisan ibu-ibu PKK,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,membalut,balut,ia membalut kakinya yang terluka,vt,v,1,v,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+19,bantal,bantal,bantal guling,n,n,13,n,n,13,n,n,13,"a,n,v",n,13,"n,v",n,13,n,n,13,"adv,n,v",n,13,"n,v",n,13,n,n,13,n
+19,benar,benar,jawaban dan pertanyaan itu benar,a,n,10,n,n,10,n,n,10,"a,n,p,v",n,10,"n,p,v",a,10,a,n,10,"a,n,p,v",n,10,"n,v",n,10,n,n,10,n
+19,keberatan,berat,saya keberatan dengan usul itu,a,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+19,cekikan,cekik,cekikannya kuat sekali,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,cela,cela,tidak ada cacat celanya sedikitpun,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,ciptaan,cipta,puisi itu ciptaannya,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,mencoleng,coleng,mereka yg mencoleng di kedai itu kemarin,vi,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+19,bercorak,corak,kain bercorak batik Pekalongan,vi,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+19,perdamaian,damai,kapan tercapainya suatu perdamaian,n,n,1,n,n,1,n,v,1,v,p,1,p,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+19,mendata,data,dia mendata kejadian itu,vt,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,divisi,divisi,divisi itu bertujuan untok menjaga keamanan,n,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+19,edukasi,edukasi,pendidikan seumur hidup,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,eksplorasi,eksplorasi,eksplorasi sumber minyak di daratan dan lepas pantai,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+19,empas,empas,dia mengempas diri di tempat tidurnya,v,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+19,gabungan,gabung,gabungan kayu itu kecil-kecil,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+19,kegaduhan,gaduh,kegaduhan itu semakin gawat,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,gores,gores,gores api,n,v,2,v,v,2,v,v,2,v,n,2,n,n,2,n,n,2,"a,n",n,2,n,n,2,n,n,2,n
+19,menggotong,gotong,kami menggotong kayu,vt,v,1,v,v,1,v,n,1,n,pron,1,pron,v,1,v,n,1,n,pron,1,pron,n,1,n,n,1,n
+19,gramatika,gramatika,gramatika Melayu,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+19,menggugah,gugah,nasihatnya menggugah hatiku,vt,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+19,guna,guna,semua yg diciptakan pasti ada gunanya,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+19,hati,hati,hati rusa,n,n,19,n,n,19,n,n,19,"a,n,pron,v",n,19,"n,pron,v",n,19,n,v,19,"a,adv,n,v",n,19,"a,n,v",n,19,"n,v",n,19,n
+19,penghematan,hemat,"pemerintah menganjurkan penghematan dl memakai listrik,",n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+19,horizon,horizon,menggapai horizon,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n
+19,berhubung,hubung,tall itu telah berhubung kembali,v,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,a,1,a,v,1,v,n,1,n,n,1,n
+19,menghukum,hukum,pemerintah akan menghukum orang yg bersalah,vt,n,1,n,n,1,n,n,1,n,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+19,ikhtiar,ikhtiar,klta harus berikhtiar untuk memperjuangkan hidup yg sebenarnya,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,pengintaian,intai,,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,mengisap,isap,dia mengisap biji mangga,vt,v,2,v,v,2,v,v,2,"n,v",v,2,"n,v",v,2,v,v,2,"n,v",n,2,n,n,2,n,n,2,n
+19,iseng,iseng,hanya iseng saja,a,a,1,a,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+19,jamban,jamban,"menjaga kebersihan jamban berarti menjaga kesehatan,",n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n
+19,terjangkau,jangkau,apakah cita-citamu itu akan terjangkau,vi,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n
+19,menjunjung,junjung,ibu sedang menjunjung air,vt,v,3,v,pron,3,pron,num,3,"a,n,num",n,3,n,v,3,v,n,3,"n,v",n,3,n,n,3,n,n,3,n
+19,menjurus,jurus,jalan ini menjurus ke pantai,vt,v,1,v,n,1,n,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+19,kandas,kandas,kapal yg kandas itu telah ditarik,a,n,1,n,v,1,v,adv,1,adv,v,1,v,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+19,karikatur,karikatur,gambar karikatur itu sangat bagus,n,n,1,n,n,1,n,n,1,n,adv,1,adv,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+19,karung,karung,belikan beras sekarung,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+19,keluarga,keluarga,ayah mengajak kami mengunjungi keluarga,n,n,7,n,n,7,n,n,7,"a,n,p,v",n,7,"a,adv,n,p",n,7,n,v,7,"a,n,v",n,7,"n,v",n,7,n,n,7,n
+19,kemari,kemari,besok ibuku akan datang kemari,v,n,1,n,n,1,n,v,1,v,v,1,v,v,1,v,pron,1,pron,adv,1,adv,n,1,n,n,1,n
+19,mengepalai,kepala,dia yg mengepalai komplotan ml,vt,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+19,kepiting,kepiting,kepiting bangkang,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+19,kerdil,kerdil,orang kerdil takpernah menjadi besar,a,n,1,n,a,1,a,n,1,n,a,1,a,a,1,a,n,1,n,a,1,a,n,1,n,n,1,n
+19,berkirim,kirim,kami berkirim barang ini buat adinda di sana,vt,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,konsespsi,konsespsi,konsespsi nilai Gurindam 12,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,koran,koran,koran Riau Pos,n,n,9,n,n,9,n,a,9,"a,n,v",n,9,"adv,n,v",n,9,n,n,9,"a,n,v",n,9,n,n,9,n,n,9,n
+19,kekosongan,kosong,kekosongan hati,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+19,mengukuhkan,kukuh,kegunaan tiang adalah untuk mengukuhkan bangunan,vt,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,ladang,ladang,pak tani menanamiladangnya,n,n,2,n,n,2,n,pron,2,"n,pron",v,2,"n,v",n,2,n,a,2,"a,n",n,2,n,n,2,n,n,2,n
+19,lagi,lagi,ayah lagi tidur,adv,n,137,n,n,137,n,n,137,"a,adv,n,num,pron,v",n,137,"a,n,p,pron,v",adv,137,adv,n,137,"a,adv,n,pron,v",n,137,"a,adv,n,pron,v",n,137,"n,v",n,137,n
+19,terlatih,latih,dia telah terlatih dg hal-hal seperti itu,vi,v,1,v,v,1,v,adv,1,adv,n,1,n,a,1,a,a,1,a,n,1,n,n,1,n,n,1,n
+19,melawak,lawak,mereka melawak di panggung gembira,n,n,3,n,v,3,v,a,3,"a,n",v,3,"pron,v",v,3,v,v,3,"n,v",n,3,n,n,3,n,n,3,n
+19,perlawanan,lawan,perlawanan tadi kurang seru,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,lembaga,lembaga,semalam aku jumpa lembaga,n,n,3,n,n,3,n,n,3,n,n,3,"n,v",n,3,n,n,3,"n,v",n,3,"n,v",n,3,n,n,3,n
+19,lipstik,lipstik,lipstik merah muda,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,lipur,lipur,hatinya belum lipur,v,a,2,a,n,2,n,n,2,n,n,2,"n,v",v,2,v,a,2,a,n,2,n,n,2,n,n,2,n
+19,loak,loak,buang kertas itu dl loak,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,longgar,longgar,baju yg kupakai longgar,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,mabuk,mabuk,"karena minum arak, mereka jadi mabuk",v,a,2,a,n,2,n,n,2,"n,pron",n,2,"n,v",v,2,v,a,2,"a,v",n,2,n,n,2,n,n,2,n
+19,memabukkan,mabuk,jauhilah minuman yg memabukkan,vt,n,1,n,n,1,n,v,1,v,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+19,makna,makna,kepergianku ke sini membawa makna,n,n,1,n,n,1,n,n,1,n,p,1,p,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+19,mantra,mantra,di desa masih banyak orang menggunakan mantra sbg pengobatan,n,a,5,a,n,5,n,n,5,"a,n,v",n,5,n,n,5,n,n,5,"a,n,v",n,5,"n,v",n,5,n,n,5,n
+19,mayat,mayat,mayatnya telah dikuburkan,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,"n,p",n,3,n,n,3,n,n,3,n
+19,mode,mode,mengikuti mode berpakaian,n,p,1,p,n,1,n,p,1,p,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n
+19,motivasi,motivasi,beliau yg memberikan motivasi agar aku tetap sekolah,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,ternoda,noda,dia merasa ternoda,vt,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,panjar,panjar,"sbg tanda jadi, kami membayar panjar separuh",n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,memaparkan,papar,masing-masing memaparkan pendapatnya,vt,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+19,pergi,pergi,bapak sedang pergi,v,n,29,n,n,29,n,n,29,"a,adv,n,v",n,29,"adv,n,pron,v",v,29,v,n,29,"a,n,pron,v",v,29,"a,adv,n,pron,v",n,29,"n,v",n,29,n
+19,memimpin,pimpin,memimpin tangan adiknya,vt,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,posisi,posisi,posisi daerah Riau,n,n,2,n,n,2,n,a,2,"a,v",n,2,n,n,2,n,a,2,"a,n",n,2,n,n,2,n,n,2,n
+19,proteksi,proteksi,taut mesti mendapat proteksi,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n
+19,memukul,pukul,dia memukul kakiku,vt,n,2,n,n,2,n,n,2,n,n,2,n,v,2,v,n,2,n,n,2,n,n,2,n,n,2,n
+19,representatif,representatif,data itu kurang representatif,a,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,a,1,a,v,1,v,n,1,n,n,1,n
+19,meresapi,resap,,vt,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,rimbun,rimbun,pohon itu berdaun rimbun,a,v,1,v,n,1,n,n,1,n,n,1,n,a,1,a,a,1,a,n,1,n,n,1,n,n,1,n
+19,reruntuhan,runtuh,hanya tinggal reruntuhannya,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+19,sakit,sakit,kakiku terasa sakit terinjak paku,a,n,18,n,n,18,n,n,18,"a,n,pron,v",n,18,"adv,n,pron,v",a,18,a,n,18,"n,p,v",v,18,"a,n,v",n,18,n,n,18,n
+19,semena-mena,semena-mena,tindakannye semena-mena,adv,n,1,n,n,1,n,n,1,n,n,1,n,adv,1,adv,a,1,a,n,1,n,n,1,n,n,1,n
+19,menyerempet,serempet,mobil itu menyerempet sepeda,vt,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+19,singgah,singgah,singgah dulu ke rumah kami,v,v,2,v,v,2,v,a,2,"a,n",n,2,n,v,2,v,a,2,"a,adv",n,2,"n,v",n,2,n,n,2,n
+19,sisi,sisi,sisi kiri,n,n,6,n,n,6,n,n,6,"a,n,v",n,6,"n,v",n,6,n,a,6,"a,n",n,6,"n,v",n,6,"n,v",n,6,n
+19,stagnasi,stagnasi,stagnasi lalu lintas,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+19,tambah,tambah,"tambah, bu', kata anaknya",n,n,4,n,v,4,v,n,4,"a,n",n,4,n,n,4,n,n,4,"n,v",n,4,n,n,4,n,n,4,n
+19,tampil,tampil,para pemenang dipersilakan tampil,v,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+19,target,target,melampaui target,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n
+19,tenda,tenda,Suku Mantang memasang tenda di sampannya,n,n,3,n,n,3,n,n,3,n,n,3,"a,n",n,3,n,n,3,"a,n",n,3,n,n,3,n,n,3,n
+19,tender,tender,kami diberi tender oleh pimpinan perusahaan itu,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+19,terka,terka,coba kau terka apa yg kubawa,v,v,1,v,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+19,menimbulkan,timbul,pekerjaanmu akan menimbulkan bencana,vt,v,4,v,v,4,v,n,4,"n,v",n,4,"n,v",n,4,n,n,4,"n,v",n,4,n,n,4,n,n,4,n
+19,penonton,tonton,ramai penontonnya,n,n,3,n,n,3,n,n,3,n,v,3,"n,v",n,3,n,n,3,"a,n",n,3,n,n,3,n,n,3,n
+19,tukang,tukang,"kalau mencari pemangkas rambut, di sini ada tukangnya",n,n,20,n,n,20,n,n,20,"a,adv,n,v",n,20,"n,v",n,20,n,n,20,"a,n,v",n,20,n,n,20,n,n,20,n
+19,tumbuk,tumbuk,kena tumbuk,n,n,3,n,v,3,v,n,3,n,v,3,v,n,3,n,v,3,"n,v",n,3,"n,v",n,3,n,n,3,n
+19,warisan,waris,mendapat warisan,a,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n
+19,waswas,waswas,hati ini selalu waswas melihat kehadirannya di sini,a,n,1,n,n,1,n,v,1,v,n,1,n,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+19,zone,zone,zone penerbangan,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+24,taabih-abihan,abih,indak taabih-abihan dek den nasi tu,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,taabihan,abih,taabihan kue sabanyakko dek ang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,acaro,acaro,buek acaro dulu,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,adok,adok,adok ka badan din ambo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,pindah,aliah,pindah carito ka nan lain,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+24,ambang,ambang,inyo tibo di ambang patang,n,n,2,n,n,2,n,a,2,a,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+24,mamparanakan,anak,karajo Mak Ani mamparanakan pitih,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,angik,angik,baun nasinyo Iahangik,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,baransua,ansua,baransua pulang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,babani,baban,babani inyo jo tugas barek,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,babacoan,baco,alah babacoan surek tu ka amak,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,tabagak,bagak,inyolah urang nan tabagak di dalam kampuang ko,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,pambali,bali,kepeang untuak bareh,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+24,ban,ban,alah malatuih ban karetangin den,n,n,42,n,n,42,n,n,42,"a,n,num,v",n,42,"a,n,p,v",n,42,n,n,42,"a,n,p,v",n,42,"n,p,v",n,42,"n,v",n,42,n
+24,dipabaharui,baru,rumah tu alah dipabaharui nyo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,babaso,baso,babaso lah saketek makan,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,basuahan,basuah,basuahan tangan adiak tu dulu,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,tabinasoan,binaso,lai tabinasoan kasadonyo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,mambongka,bongka,inyo mambongka muatan oto,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,bor,bor,ambiak bor panggiriak basi ko,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+24,mambuduik,buduik,jan mambuduik juo kapadonyo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,pabukoan,buko,amak mambuek pabukoan,v,n,4,n,n,4,n,a,4,"a,n",v,4,"a,n,v",n,4,n,a,4,a,n,4,n,n,4,n,n,4,n
+24,mamburuan,buru,mamburuan karajo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,cacahi,cacah,bagi dalam onggok kecil cacahi lado tu dalam babarapo onggok ketek,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,bacilalek,cilalek,mukonyo bacilalek,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,bacoreang-coreang,coreang,karajonyo bacoreang-coreang,v,v,1,v,n,1,n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+24,tadaguak,daguak,tadaguak aid angek,v,n,1,n,n,1,n,n,1,n,n,1,n,unk,1,unk,n,1,n,v,1,v,n,1,n,n,1,n
+24,padama,dama,alah padama gulai tu,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,badarah,darah,badarah kakinyo tapijak kaco,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,badasarkan,dasar,badasarkan pandapek ambo tadi,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,badebaik,debaik,inyo badebaik jo gurunyo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,badempekan,dempek,duduak badempekan,v,n,1,n,n,1,n,n,1,n,n,1,n,unk,1,unk,n,1,n,n,1,n,n,1,n,n,1,n
+24,dempekan,dempek,dempekan karate tu,v,n,1,n,n,1,n,n,1,n,n,1,n,unk,1,unk,n,1,n,n,1,n,v,1,v,n,1,n
+24,didinginan,dingin,jan didinginan lamo bana ,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,didirian,diri,Balai Desa didirian tahun ...,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,tagamang,gamang,inyo tagamang tingga surang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,digambok,gambok,alah digambok pintu tu ,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,garuih,garuih,tampak garuih nyo,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,bagaruiki,garuik,bagaruiki pungguangnyo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,bagili,gili,berang inyo bagili,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,jalang,jalang,jalang lah mintuo kau,v,n,2,n,v,2,v,a,2,a,v,2,v,a,2,a,n,2,n,n,2,n,n,2,n,n,2,n
+24,dikabiri,kabiri,laki si Ani alah dikabiri,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,kalambu,kalambu,memasang kalambu,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,takalek,kalek,agak takalek rasonyo,a,a,1,a,n,1,n,n,1,n,n,1,n,a,1,a,a,1,a,n,1,n,n,1,n,n,1,n
+24,kanyang,kanyang,kanyang parauknyo,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,mangaruah,karuah,sia nan mangaruah aia tu,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,katiko,katiko,urang maliang masuak katiko kami sadang indak ado di rumah,adv,adv,3,adv,p,3,p,n,3,n,p,3,p,a,3,a,n,3,"a,n",n,3,n,n,3,n,n,3,n
+24,bakodek,kodek,nyo bakodek ka pasa,v,v,13,v,n,13,n,a,13,"a,adv,n,num,p,v",n,13,"a,n,p,v",v,13,v,v,13,"a,n,p,v",n,13,"adv,n,v",n,13,n,n,13,n
+24,korong,korong,korong iko,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+24,mangikua,kukua,mangikua kalapo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,balabiah,labiah,balabiah limo buah,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,malambaian,lambai,malambaian sapu tangan,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,dilimpok,limpok,dilimpok nasi tu jo tuduang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,mada,mada,anak tu mada bana,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,makan,makan,makan ubi,v,n,54,n,v,54,v,n,54,"a,n,num,p,v",n,54,"a,adv,n,p,pron,v",v,54,v,n,54,"a,n,num,v",n,54,"a,n,v",n,54,"n,v",n,54,n
+24,makin,makin,makin gadang makin manjadi parangainyo,adv,v,3,v,v,3,v,v,3,v,v,3,v,adv,3,adv,n,3,n,v,3,v,n,3,n,n,3,n
+24,manjo,manjo,anak manjo,a,a,2,a,n,2,n,v,2,"a,v",n,2,n,a,2,a,v,2,v,n,2,n,n,2,n,n,2,n
+24,muekan,muek,muekan panuah-panuah,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,muluik,muluik,mancuci muluik,n,n,3,n,n,3,n,a,3,"a,n",n,3,"n,v",n,3,n,n,3,"n,v",n,3,n,n,3,n,n,3,n
+24,muncua,muncua,muncua ikan gadang,v,n,1,n,n,1,n,n,1,n,n,1,n,unk,1,unk,n,1,n,n,1,n,n,1,n,n,1,n
+24,diosong-osong,osong,diosong-osongnyo juo kotak tu,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,pacuan,pacu,pacuan kudo,v,a,4,a,n,4,n,n,4,"a,n",n,4,"a,n",a,4,a,n,4,"a,n",n,4,n,n,4,n,n,4,n
+24,paik,paik,kopi ko paik rasonyo,a,n,2,n,a,2,a,n,2,n,n,2,"a,n",n,2,n,n,2,n,n,2,"a,n",n,2,n,n,2,n
+24,dipalantai,panlanta,lapau kopi tu lai dipalantai,v,v,2,v,v,2,v,n,2,n,n,2,"n,v",v,2,v,v,2,v,n,2,n,n,2,n,n,2,n
+24,parah,parah,parah santan tu,v,v,1,v,n,1,n,n,1,n,n,1,n,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+24,dirancakan,rancak,dirancakan lah saketek,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,maraso,raso,nenek maraso sadiah mandanga kajadian tu,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,marusuahan,rasuah,ibu marusuahan adiak nan sakik,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,barengge,rengge,ayam barengge di batang jambu,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,tarokoki,rokok,lai tarokoki deknyo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,sabalah,sabalah,mato ambo sabalah kida ko bangkak,adv,num,4,num,n,4,n,num,4,"n,num",n,4,n,n,4,n,num,4,"n,num",n,4,"n,v",n,4,n,n,4,n
+24,sabuang,sabuang,inyo tukang sabuang ayam,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,sae,sae,baiyo-iyo sae lah,adv,v,4,v,v,4,v,v,4,"a,v",n,4,n,v,4,v,n,4,"a,n,v",n,4,n,n,4,n,n,4,n
+24,basalero,salero,aden indak basalero makan doh,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,samantangpun,samantang,samantangpun inyo kayo awak indak mamintak ka inyo doh,adv,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,sanjo,sanjo,ari alah sanjo,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+24,saudagar,saudagar,saudagar kayo,n,n,4,n,n,4,n,n,4,"a,n",a,4,"a,n,v",n,4,n,v,4,"n,v",n,4,"n,v",n,4,n,n,4,n
+24,sanang,senang,sanang jo judi,a,a,2,a,a,2,a,n,2,n,a,2,"a,n",n,2,n,a,2,a,n,2,n,v,2,"n,v",n,2,n
+24,manyesoan,serap,parangai anak tu manyesoan amaknyo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,siosio,siosio,siosio manuruiknyo,adv,adv,1,adv,adv,1,adv,n,1,n,a,1,a,adv,1,adv,adv,1,adv,a,1,a,n,1,n,n,1,n
+24,pasoalan,soal,apo pasoalannyo ,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,basobok,sobok,basobok bareh ko jo bareh puluik,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,sobokan,sobok,sobokan lah bareh tu,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,panyolang,solang,inyo panyolang kecek urang gadang,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,som,som,som kain tu indak elok,n,n,5,n,n,5,n,n,5,"a,n",n,5,n,n,5,n,n,5,n,n,5,n,n,5,n,n,5,n
+24,sumangaik,sumangaik,sumangaik nvo bakurang sajak ...,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+24,susun,susun,susun buku tu ,v,v,2,v,n,2,n,n,2,"n,v",n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+24,menagiah,tagiah,menagiah utang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,takan,takan,takan tombolnyo,v,n,4,n,v,4,v,n,4,"n,v",v,4,"n,v",n,4,n,v,4,"a,n,p,v",v,4,v,n,4,n,n,4,n
+24,talok,talok,indak talok den maangkeknyo,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,bataranak,taranak,karajonyo bataranak jawi,v,v,1,v,v,1,v,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+24,manempean,tempe,manempean karateh ka dindiang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,tidua,tidua,jan tidua di situ,v,n,6,n,n,6,n,n,6,"n,pron",n,6,n,n,6,n,n,6,"n,num,p,v",n,6,"n,p",n,6,n,n,6,n
+24,tatidua,tidua,urang tatidua di bawah batang kayu,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,manuduangi,tuduang,anak tu manuduangi amaknyo jo payuang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,tungau,tungau,digigik tungau,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,tunggang,tunggang,,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,ubeki,ubek,ubeki batuaknyo,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,umanaikan,umanaik,umanaikan ka anak ang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+24,umbuakan,umbuak,umbuakan supayo inyo namuah pai,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,baaakalan,akal,,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,aku,aku,dibari uma wadai,pron,n,454,n,n,454,n,n,454,"a,adv,n,num,p,v",n,454,"a,adv,n,p,pron,v",n,454,n,n,454,"a,adv,n,num,p,pron,v",v,454,"a,adv,n,p,pron,v",n,454,"n,v",n,454,n
+46,maanginakan,angin,maanginakan baju baal,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,tabair,bair,lagi bajalan tabair ratik kayu,v,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+46,bangkit,bangkit,bangkit iwak di rinjing!,v,v,3,v,v,3,v,n,3,"n,v",v,3,"n,v",v,3,v,v,3,"n,v",n,3,"a,n",n,3,n,n,3,n
+46,bisa,bisa,hanyar bisa mambaca,v,n,205,n,n,205,n,n,205,"a,adv,n,num,p,pron,v",n,205,"a,adv,n,p,pron,v",a,205,a,n,205,"a,adv,n,p,pron,v",n,205,"a,adv,n,p,pron,v",n,205,"n,v",n,205,n
+46,bulirit,buliritan,mambawa handayang nyiur bulirit,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bungul,bungul,bungul banar,a,a,1,a,n,1,n,n,1,n,n,1,n,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+46,cangang,cangang,cangang ka muha,v,v,1,v,v,1,v,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+46,mancucul,cucul,mancucul pahumaan,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,cundai,cundai,batang nyiur cundai ka pahumaan,a,a,1,a,a,1,a,a,1,a,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+46,magaas,gaas,tikus magaas mun musim panghujan,v,v,1,v,v,1,v,p,1,p,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+46,gapit,gapit,gapit wan paring,v,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+46,manggusari,gusar,mun di tangah urang jangan manggusari anak,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bahahar,hahar,bahahar inya manyacii lampu paratan lampu mati,adv,n,2,n,n,2,n,n,2,n,n,2,n,unk,2,unk,v,2,v,n,2,n,n,2,n,n,2,n
+46,bahampul,hampul,sasar balawas mambawa bahampul,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,tahangit,hangit,aku tih manyanga gaguduh tahangit,a,a,1,a,adv,1,adv,n,1,n,n,1,n,a,1,a,v,1,v,v,1,v,n,1,n,n,1,n
+46,maharaakan,hara,inya maharaakan lakinya wan babinian lain,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,a,1,a,a,1,a,n,1,n,n,1,n
+46,harit,harit,harit haja saurang,v,v,2,v,v,2,v,p,2,"n,p",n,2,"adv,n",v,2,v,n,2,n,n,2,n,n,2,n,n,2,n
+46,mahawar,hawar,,v,v,3,v,v,3,v,n,3,"n,v",n,3,n,v,3,v,n,3,n,n,3,n,n,3,n,n,3,n
+46,mahinamakan,hinam,mahinamakan hanyar kayah urang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bahulat,hulat,tiwadaknya bahuat,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,baikam,ikam,wan kuitan jangan baikam,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,a,1,a,n,1,n,n,1,n,n,1,n
+46,baingsut,ingsut,ingsut itungannya,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,baitukan,ituk,mun main jangan baitukan,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,jimpulut,jimpulut,tangan ading jimpulut bakas licak,v,n,2,n,n,2,n,n,2,n,v,2,v,unk,2,unk,n,2,n,n,2,n,n,2,n,n,2,n
+46,juhung,juhung,kalu pina ikam kujuhung,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,manjurak,jurak,amun manjurak mangga pakai kayu nang panjang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bakabun,kabun,inya bakabun jawau,v,v,1,v,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+46,bakaduh,kaduh,mun uyuh jangan bakaduhlah,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bakajut,kajut,inya pang bakajut manyubarang pas taranjah sapida,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bakalupus,kalupus,kakanakan nang dalam parut gin sudah bakalupus jua,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,kapau,kapau,kapaulah limaunya?,adv,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,kapuhunan,kapuhunan,rasai ha saikit tatamba kapuhunan,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,karubuti,karubut,karubuti pang kuitan sidin sudah tuha,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bakarujut,karujut,kanapa mataku bakarujut,v,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+46,bakarum,karum,tangannya bakarum,adv,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,pangicuhnya,kicuh,malam tadi nangpangicuhnya,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bakunal,kunal,inya kada sua bakunal,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bakusai,kusai,bakusai napa pina babau banar,v,v,1,v,v,1,v,a,1,a,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+46,malambar,lambar,gawain kami malambar,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,kalanjaran,lanjar,jangan kalanjaran bajalan,adv,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,kalanjian,lanji,jangan kalanjian kaitu pang!,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,lanji,lanji,lanjiannya ikam ni,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,balimpua,limpua,kami balimpua ja lah kada kawa singgah,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,mahayaakan,mahayaakan,inya mahayaakan banar amun adingnya tulak,v,v,2,v,v,2,v,n,2,n,n,2,"n,p",v,2,v,a,2,"a,n",v,2,"n,v",n,2,n,n,2,n
+46,bamal,mal,baju nang kujahit ni bamal,v,v,1,v,v,1,v,p,1,p,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+46,malah,malah,malah inya nang kada tulak,a,a,19,a,n,19,n,a,19,"a,n",n,19,"a,n,v",adv,19,adv,a,19,"a,n,p,v",n,19,"adv,n,v",n,19,n,n,19,n
+46,mandam,mandam,panglihatanku ikam tu mandam tarus,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,manggahiak,manggahiak,lawas banar sudah inya garing sampai manggahiak,a,a,1,a,a,1,a,a,1,a,a,1,a,a,1,a,a,1,a,a,1,a,n,1,n,n,1,n
+46,mangit,mangit,rasa mangit pang sudah wadai nani,a,a,1,a,adv,1,adv,n,1,n,adv,1,adv,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+46,mumuk,mumuk,batisnya mumuk bakas tarujuk mutur,a,a,2,a,v,2,v,n,2,n,a,2,"a,n",a,2,a,v,2,"p,v",n,2,n,n,2,n,n,2,n
+46,pamurahnya,murah,mama nukar sayur pamurahnya,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,banakal,nakal,imbah ganal ganal kakanak nitu banakal,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,ngangar,ngangar,ngangar anjing batangah malaman,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+46,banyiur,nyiur,,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,kapadihan,padih,inya kuriak-kuriak kapadihan,a,a,1,a,adv,1,adv,a,1,a,adv,1,adv,a,1,a,a,1,a,adv,1,adv,n,1,n,n,1,n
+46,tapancar,pancar,tapancar banyu mata kajadian tatawa bahimat,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,pancatan,pancat,hayam di sini pancatan sabarataan,v,v,1,v,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+46,tapanjang,panjang,kayu ngini tapanjang dp nang sabutingnya,a,a,1,a,n,1,n,a,1,a,n,1,n,a,1,a,a,1,a,n,1,n,n,1,n,n,1,n
+46,bapamantang,pantang,inya bapamantang makan lakatan,v,v,2,v,v,2,v,n,2,n,n,2,n,v,2,v,v,2,v,n,2,n,n,2,n,n,2,n
+46,tapapas,papas,rumputnya tapapas,v,n,1,n,n,1,n,n,1,n,n,1,n,unk,1,unk,v,1,v,v,1,v,n,1,n,n,1,n
+46,tapatuh,patuh,aku tapatuh lawan adingnya dp kaka nya,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,tapijim,pijim,matanya tapijim satumat,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+46,bapikah,pikah,dahannya pikah,adv,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,pingkut,pingkut,pingkut kuat-kuat biar kada gugur,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+46,purna,purna,"duitnya kada dipakai, masih purna kada bauna",a,a,1,a,a,1,a,a,1,a,a,1,a,a,1,a,a,1,a,a,1,a,n,1,n,n,1,n
+46,purun,purun,purun banar inya lawan aku,a,n,1,n,n,1,n,n,1,n,p,1,p,n,1,n,a,1,a,v,1,v,n,1,n,n,1,n
+46,pusut,pusut,pusut kapalanya bagamatan,v,v,1,v,v,1,v,v,1,v,n,1,n,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n
+46,marandakakan,randak,inya tu katuju banar marandakakan bajunya,v,v,1,v,v,1,v,a,1,a,n,1,n,v,1,v,a,1,a,v,1,v,n,1,n,n,1,n
+46,tarangsang,rangsang,inya mulai tarangsang imbah disuntik bidan,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,baruntai,runtai,kalalawar tu pina baruntai di tawing guha,v,v,1,v,v,1,v,a,1,a,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+46,sahut,sahut,sahut mun urang mangiyau,v,v,1,v,n,1,n,p,1,p,n,1,n,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n
+46,salamatan,salamat,salamatan ja barataan,adv,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,basandar,sandar,jangan basandar di situ,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,p,1,p,n,1,n,n,1,n
+46,manyangka,sangka,aku kada manyangka inya nang bakaramput,v,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+46,tasaru,saru,kada papalah tasaru urang subarang?,v,v,3,v,v,3,v,v,3,"n,v",n,3,"n,v",v,3,v,n,3,"n,v",n,3,n,n,3,n,n,3,n
+46,manyintar,sintar,kada usah gin manyintar di situ,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,sirangsiruk,sirangsiruk,kenapa maka sirangsiruk andakannya?,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,tasuak,suak,tanaga adingnya tasuak daripada kakanya,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,bakasudahan,sudah,kakanak ngini kada bakasudahan manangis,v,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+46,manyugihakan,sugih,duit cuntanan tu kada manyugihakan jua,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,taat,taat,inya taat baibadah,v,a,7,a,a,7,a,a,7,"a,n,v",v,7,"a,n,v",a,7,a,n,7,"adv,n,v",n,7,"n,v",n,7,n,n,7,n
+46,tagur,tagur,inya kakanakan nang nakal ngitu,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,p,1,p,v,1,v,n,1,n,n,1,n
+46,tatangkis,tangkis,pukulannya tatangkis sampai kada kawa manganai awak,v,v,1,v,v,1,v,n,1,n,p,1,p,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+46,manangkiwang,tangkiwang,kita harus manangkiwang di batang kayu ngini,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,batasbih,tasbih,sidin itu batasbih tarus di masjid,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,tingkulup,tingkulup,pancinya gugur tingkulup,adv,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,batumbang,tumbang,,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,batunjul,tunjul,"sapidaku miris, tapaksa aku batunjul",v,n,1,n,n,1,n,n,1,n,n,1,n,unk,1,unk,n,1,n,n,1,n,n,1,n,n,1,n
+46,uar,uar,,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,taudal,udal,nasinya sdh tapalanjur taudal ka dlm rantang,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,maungkum,ungkum,sidin maungkum pisang,v,v,2,v,v,2,v,n,2,"a,n",n,2,n,v,2,v,v,2,"a,v",n,2,n,n,2,n,n,2,n
+46,urak bulu,urak,,ki,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+46,wani,wani,inya wani bakalahi,a,n,23,n,n,23,n,n,23,"a,n,p,v",n,23,"n,p,pron,v",n,23,n,n,23,"a,n",n,23,"a,n,v",n,23,"n,v",n,23,n
+91,anggogoh,anggogoh,anggogoh habang ai ,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+91,arsak,arsak,arsak ni bah,v,a,1,a,a,1,a,a,1,a,n,1,n,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+91,asik,asik,aha na asik ai,a,a,1,a,a,1,a,n,1,n,a,1,a,a,1,a,n,1,n,v,1,v,n,1,n,n,1,n
+91,bagi,bagi,bagi ma duit ai,n,v,4,v,v,4,v,n,4,"a,n",n,4,"n,v",v,4,v,n,4,n,n,4,n,n,4,n,n,4,n
+91,baluhat,baluhat,mangalop bah pakon baluhat kaka,n,n,2,n,n,2,n,p,2,"n,p",n,2,n,n,2,n,n,2,n,v,2,v,n,2,n,n,2,n
+91,banggor,banggor,banggor inang ni,a,a,1,a,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+91,barah,barah,barah lobei hujon,p,a,2,a,n,2,n,adv,2,"a,adv",n,2,"a,n",n,2,n,adv,2,"a,adv",adv,2,adv,n,2,n,n,2,n
+91,baringka,baringka,baringka soban ai,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n
+91,bauk,bauk,marisi omei bauk ni dayok,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,mambotoh,botoh,ganup do halak mambotoh duit,v,v,4,v,v,4,v,n,4,"n,pron",n,4,"adv,n",v,4,v,v,4,v,n,4,"n,v",n,4,n,n,4,n
+91,botou,botou,botouhu roh hujon,n,n,1,n,n,1,n,num,1,num,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n
+91,buhu,buhu,buhu ni tobu payah itagil,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,n,n,3,"a,n",n,3,n,n,3,n,n,3,n
+91,butir,butir,tolur tolu butir,n,n,4,n,n,4,n,num,4,"n,num",num,4,"n,num",n,4,n,n,4,n,n,4,n,n,4,n,n,4,n
+91,daul,daul,daul do parsahapanmu,a,a,1,a,a,1,a,n,1,n,n,1,n,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+91,manderset,derset,manderset mando ai halani naborit,v,v,1,v,p,1,p,adv,1,adv,adv,1,adv,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+91,deseng,deseng,deseng sorani bah,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,diha-diha,diha-diha,roh do ganup dihadiha tikki pesta ai,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+91,idopok,dopok,idopok halak do tobu laho mambuatsi,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+91,dungkol,dungkol,dungkol hu ahap duri naheiku,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,gadam,gadam,"halak ai hona gadam, tene?",n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,gajur,gajur,boltokni gajur,a,a,1,a,a,1,a,n,1,n,a,1,a,a,1,a,a,1,a,v,1,v,n,1,n,n,1,n
+91,goloh,goloh,goloh tumang bani garama ai,a,a,1,a,v,1,v,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+91,gondit,gondit,au mamboli gondit i tiga,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n
+91,gurapas,gupak,ia gurapas marlahoan,a,a,1,a,v,1,v,n,1,n,n,1,n,a,1,a,v,1,v,v,1,v,n,1,n,n,1,n
+91,harunrun,harunrun,harunrun nami sihal tapi seng do baen,a,a,1,a,adv,1,adv,n,1,n,adv,1,adv,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+91,hirah,hirah,hirah lobei parang ai!,v,v,1,v,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n
+91,manghonongi,honong,manghonongi unong,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+91,huat,huat,huat do hape ia mangangkat batu ai,a,a,1,a,n,1,n,n,1,n,n,1,n,a,1,a,a,1,a,n,1,n,n,1,n,n,1,n
+91,hutik,hutik,ia mangindo hutik duit bani inangni,a,a,1,a,adv,1,adv,n,1,n,adv,1,adv,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+91,mangiligi,iligi,mangiligi na mateian,v,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+91,jerat,jerat,jerat ni halak na matei i jai,n,n,6,n,n,6,n,n,6,n,n,6,"n,v",n,6,n,n,6,"n,v",n,6,"n,v",n,6,n,n,6,n
+91,jonggur,jonggur,rumah na jonggur,a,a,1,a,a,1,a,n,1,n,n,1,n,a,1,a,v,1,v,v,1,v,n,1,n,n,1,n
+91,kaho,kaho,aha kahoni ?,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+91,lambak,lambak,tobal do lambak ni galuh ai!,n,n,1,n,n,1,n,n,1,n,p,1,p,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+91,landou,landou,tobu i juma nami domma landon,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+91,lansei,lansei,halani marguro-guro lansei ia horjahon i rumah,a,a,1,a,n,1,n,a,1,a,p,1,p,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+91,lantang,lantang,lantang do rumah nami,a,a,1,a,n,1,n,n,1,n,n,1,n,a,1,a,adv,1,adv,p,1,p,n,1,n,n,1,n
+91,lantos,lantos,ulang ma lantos tu,a,a,1,a,n,1,n,n,1,n,v,1,v,a,1,a,a,1,a,n,1,n,n,1,n,n,1,n
+91,latak,latak,taridah do bau ni latak ai anggo maruapuran,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,layangi,layang,hu layangi ho,v,v,1,v,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+91,leat,leat,au leat do hu sikolah saya,adv,adv,1,adv,n,1,n,n,1,n,n,1,n,adv,1,adv,n,1,n,n,1,n,n,1,n,n,1,n
+91,lintagtag,lintagtag,lintagtag madabuh humbani bulung ni hawei,n,n,1,n,n,1,n,p,1,p,p,1,p,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,lisak,lisak,manuk-manuk ai lisak tumang,a,a,1,a,v,1,v,a,1,a,n,1,n,a,1,a,adv,1,adv,v,1,v,n,1,n,n,1,n
+91,loheian,lohei,loheian ia dob marsuan i sabah ia,n,n,3,n,n,3,n,n,3,"n,p",n,3,"n,p",n,3,n,n,3,"n,v",n,3,n,n,3,n,n,3,n
+91,lontas,lontas,lontas garama ai nokkan omei nokkan omeita i juma pemuda,v,a,1,a,p,1,p,n,1,n,p,1,p,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+91,losei,losei,"anggo domma losei, mulak ma!",v,v,1,v,n,1,n,adv,1,adv,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+91,majol,majol,majol pisor min do i boan ho,a,a,1,a,v,1,v,v,1,v,v,1,v,a,1,a,v,1,v,v,1,v,n,1,n,n,1,n
+91,mal-mal,mal,parau ai mal-mal i hunduli,adv,adv,1,adv,adv,1,adv,n,1,n,adv,1,adv,adv,1,adv,n,1,n,adv,1,adv,n,1,n,n,1,n
+91,emur,mangemur,,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+91,masa,masa,aha na masa i Saribudolok?,n,n,8,n,n,8,n,n,8,"a,n,num",n,8,"a,n,p,v",n,8,n,n,8,"adv,n",n,8,"n,num,v",n,8,n,n,8,n
+91,mayap,mayap,tuktukku mayap i ombus logou,v,v,1,v,n,1,n,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+91,milas,milas,mesin kareta ai milas tumang halani dommah dokkah mardalan,a,a,13,a,a,13,a,n,13,"a,n,p",a,13,"a,n,v",a,13,a,n,13,"a,n",n,13,"a,n,num,v",n,13,n,n,13,n
+91,mumuk,mumuk,kaen ai domma mukmuk,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+91,munjar,munjar,ia manliar munjar dassa,v,v,1,v,n,1,n,n,1,n,adv,1,adv,v,1,v,v,1,v,a,1,a,n,1,n,n,1,n
+91,naenei,naenei,sonaima naenei ompung mubah,adv,adv,2,adv,n,2,n,n,2,n,n,2,n,adv,2,adv,adv,2,adv,n,2,n,n,2,n,n,2,n
+91,naporon,naporon,adong do ulog i naporon,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n
+91,nar-nar,nar-nar,ulang idogei nar-nar ai,n,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,nari,nari,sadari nari mulak inang hun kota,adv,v,12,v,n,12,n,n,12,"a,n,num,v",n,12,"adv,n,p,v",v,12,v,adv,12,"adv,n",n,12,"adv,n,p,v",n,12,n,n,12,n
+91,oak,oak,oak mangigi au manangar,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n
+91,omou,omou,ganupan turi-turianmu omou hagasupan,a,a,1,a,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+91,ongkap,ongkap,ongkap songon nai tutung,a,a,1,a,a,1,a,n,1,n,n,1,n,a,1,a,n,1,n,a,1,a,n,1,n,n,1,n
+91,palei,palei,palei dassa ho mahorja,a,a,1,a,n,1,n,n,1,n,adv,1,adv,a,1,a,n,1,n,v,1,v,n,1,n,n,1,n
+91,parah,parah,parah do pangahapni,v,v,12,v,n,12,n,n,12,"a,n,p,v",n,12,"n,p",a,12,a,v,12,"adv,n,v",n,12,n,n,12,n,n,12,n
+91,paris,paris,roh udan paris,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,pasul,pasul,ulang pasul,a,a,1,a,v,1,v,n,1,n,v,1,v,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n
+91,paturut,paturut,paturut misir lobei,v,v,2,v,v,2,v,v,2,"n,v",n,2,"n,v",v,2,v,v,2,"n,v",n,2,"n,v",n,2,n,n,2,n
+91,pegol,pegol,pegol balobasni,a,a,1,a,v,1,v,a,1,a,n,1,n,a,1,a,a,1,a,n,1,n,n,1,n,n,1,n
+91,piar,piar,i lobei omei in,v,v,1,v,n,1,n,n,1,n,n,1,n,v,1,v,n,1,n,v,1,v,n,1,n,n,1,n
+91,pitut,pitut,pitut lubangni igung ,v,v,1,v,n,1,n,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+91,pogih,pogih,pogit daini bagad on,a,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+91,pokan,pokan,eda marjual sia hu pokan,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,v,2,"n,v",n,2,n,n,2,n,n,2,n
+91,poltik,poltik,poltik bahen panangkut,a,a,1,a,a,1,a,a,1,a,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+91,iporam,poram,iporam mangga ase mabei,v,v,2,v,v,2,v,a,2,"a,v",a,2,"a,n",v,2,v,a,2,a,v,2,"n,v",n,2,n,n,2,n
+91,puru,puru,bahat puru ni,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,a,1,a,v,1,v,n,1,n,n,1,n
+91,manranang,ranang,domma manranang bah ai,v,v,1,v,v,1,v,adv,1,adv,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+91,ranggou,ranggou,ilangma ranggou bahen panuanmu tane,a,a,2,a,a,2,a,a,2,"a,n",a,2,"a,n",a,2,a,v,2,"n,v",n,2,n,n,2,n,n,2,n
+91,ratah,ratah,ratah idahon pamandangan di Dolog Simbolon ai,a,v,1,v,n,1,n,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+91,ring-ring,ring-ring,"jolma, bahat ring-ring badan ni",n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,rumah,rumah,,n,n,183,n,n,183,n,n,183,"a,n,p,v",n,183,"a,n,p,pron,v",n,183,n,n,183,"a,adv,n,num,p,v",n,183,"a,adv,n,p,pron,v",n,183,"n,v",n,183,n
+91,rumbung,rumbung,si Tongat jenges marrumbung,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+91,sahal,sahal,sahal dai ni salak ai,a,a,1,a,a,1,a,n,1,n,n,1,n,a,1,a,n,1,n,n,1,n,n,1,n,n,1,n
+91,sahan,sahan,boan hu jon sahan in!,n,n,1,n,n,1,n,n,1,n,p,1,p,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,salohot,salohot,"sada hutinta ni halak Simalungun, nini songon anggo diidah lang iboban, ahama ai? aima salohot",n,n,2,n,n,2,n,n,2,"n,v",n,2,n,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+91,sia,sia,nongkan indahan bae sia!,n,v,2,v,n,2,n,n,2,n,n,2,n,a,2,a,n,2,n,n,2,n,n,2,n,n,2,n
+91,sihap,sihap,sihap do ia roh,a,a,1,a,a,1,a,n,1,n,a,1,a,a,1,a,v,1,v,a,1,a,n,1,n,n,1,n
+91,sodang,sodang,sodang mardiha ho nabudari i jabu?,adv,adv,1,adv,n,1,n,n,1,n,n,1,n,adv,1,adv,n,1,n,n,1,n,n,1,n,n,1,n
+91,soh,soh,ulangma nasiam soh anggo garama ope!,n,n,2,n,n,2,n,p,2,"n,p",p,2,p,n,2,n,n,2,n,n,2,n,n,2,n,n,2,n
+91,sorot,sorot,,n,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+91,subut,subut,dopma subut guru parlajaran ai,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+91,isumsam,sumsam,taboh do hape dekke na isumsam,v,v,1,v,v,1,v,n,1,n,a,1,a,v,1,v,v,1,v,v,1,v,n,1,n,n,1,n
+91,tang,tang,sai do tang harosukni,adv,n,4,n,n,4,n,n,4,"n,v",n,4,n,n,4,n,adv,4,"adv,n,v",v,4,"n,v",n,4,n,n,4,n
+91,martartar,tartar,bahat duitni martartar i jai,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n
+91,tasak,tasak,domma tasak indahanmu i?,a,a,1,a,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n,n,1,n
+91,telpak,telpak,ai mase telpak na sada on?,adv,adv,1,adv,adv,1,adv,adv,1,adv,adv,1,adv,adv,1,adv,adv,1,adv,v,1,v,n,1,n,n,1,n
+91,tenjalak,tenjalak,mase tenjalak ho i jin?,v,v,1,v,v,1,v,adv,1,adv,n,1,n,v,1,v,pron,1,pron,n,1,n,n,1,n,n,1,n
+91,itilpak,tilpak,mase itilpak bunga on?,v,v,1,v,v,1,v,a,1,a,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+91,itioshon,tios,otik pe lang itioshonni hita,v,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,,not_found,0,
+91,itunila,tunila,mase lang itunila holah tompoh ai?,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,n,1,n,n,1,n,n,1,n,n,1,n
+91,mangupir,upir,lalap mangupir do tong uluni anggo isuruh,v,v,1,v,v,1,v,n,1,n,n,1,n,v,1,v,v,1,v,n,1,n,n,1,n,n,1,n

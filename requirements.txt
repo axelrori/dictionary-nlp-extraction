@@ -1,0 +1,11 @@
+# Tested with Python 3.12 (Anaconda). Versions are the ones the results were produced with.
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.9
+nltk>=3.9
+stanza>=1.11            # Indonesian POS model for kata_tujuan labels (downloaded on first run)
+sklearn-crfsuite>=0.5   # 12d. CRF tagger
+torch>=2.4              # 12e. IndoBERT tagger
+transformers>=4.40      # 12e. IndoBERT tagger
+jupyter
+nbconvert>=7.16         # used by run_all.sh

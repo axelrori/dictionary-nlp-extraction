@@ -1,0 +1,16 @@
+dict_id,stage,recall_raw (%),recall_reachable (%),quality_metric,quality (%)
+1,BilLex,28.0,64.3,has_translation,96.4
+1,Morphology,3.0,7.1,(none — non-POS),
+1,Parcor,28.0,33.3,pair_accuracy,32.1
+17,BilLex,29.0,63.0,has_translation,100.0
+17,Morphology,3.0,6.5,(none — non-POS),
+17,Parcor,23.2,39.1,pair_accuracy,30.4
+47,BilLex,30.0,66.7,has_translation,96.7
+47,Morphology,6.0,13.3,(none — non-POS),
+47,Parcor,33.0,51.1,pair_accuracy,48.5
+78,BilLex,76.0,88.2,has_translation,97.4
+78,Morphology,26.0,30.6,(none — non-POS),
+78,Parcor,58.0,63.5,pair_accuracy,37.9
+85,BilLex,47.0,68.1,has_translation,57.4
+85,Morphology,24.0,34.8,(none — non-POS),
+85,Parcor,24.0,27.5,pair_accuracy,4.2

@@ -1,0 +1,6 @@
+dict_id,is_id_source,total_parcor_rows,gold_with_sentence,gold_reachable,gold_found,gold_found_reachable,recall_raw (%),recall_reachable (%),pair_accuracy (%)
+1,0,2940.0,100.0,42.0,28.0,14.0,28.0,33.3,32.1
+17,0,1702.0,99.0,46.0,23.0,18.0,23.2,39.1,30.4
+47,0,2839.0,100.0,45.0,33.0,23.0,33.0,51.1,48.5
+78,0,2854.0,100.0,85.0,58.0,54.0,58.0,63.5,37.9
+85,0,2429.0,100.0,69.0,24.0,19.0,24.0,27.5,4.2
